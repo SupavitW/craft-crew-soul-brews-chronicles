@@ -7,4 +7,5 @@ This file tracks the attendees for Batch 01 of the Craft Crew Chronicles.
 | Number* | Nickname/TH* | Discord Name* | FB Name | GitHub Account |
 |---------|--------------|---------------|---------|----------------|
 | 1       | นัท          | nazt          | Nat Weerawan    |   nazt             |
-| 2       | นัท          | catbutter          | -    |   nazt             |
+| 2       | นัท          | catbutter     | -    |   nazt             |
+| 3       | Poom         | PandaSamurai | -    | SupavitW       |
